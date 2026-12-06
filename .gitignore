@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+.env
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+__pycache__/
+*.py[cod]
+.venv/
+venv/
